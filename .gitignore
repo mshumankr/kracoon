@@ -1,0 +1,29 @@
+# Local credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+*.pem
+*.key
+
+# Generated files and caches
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
+
+# Local installers and video recordings (recordings exceed GitHub's file limit)
+*.exe
+*.mp4
+*.winmd
+
+# Personal documents excluded from publication
+*이력서*
+*급여*
