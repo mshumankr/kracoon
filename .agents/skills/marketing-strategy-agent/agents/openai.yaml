@@ -1,0 +1,4 @@
+interface:
+  display_name: "마케팅 전략 에이전트"
+  short_description: "광고 데이터와 회의록을 연결해 근거 중심 전략과 실행 과제를 정리합니다"
+  default_prompt: "$marketing-strategy-agent 광고 데이터와 회의록을 분석해 다음 2주 마케팅 전략과 실행 과제를 정리해줘."
